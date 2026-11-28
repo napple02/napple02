@@ -14,6 +14,7 @@
 |---|---|
 | **[edi-tool](https://github.com/edi-tool)** | 教育・編集実務向けの、ブラウザ完結ツール集。ファイルは外部送信しません。→ [ポータル](https://edi-tool.github.io/) |
 | **[surf90](https://github.com/surf90)** | 茅ヶ崎の海の情報ツール（非公式・個人開発）。→ [ポータル](https://surf90.github.io/) |
+| **[natsuki-ishikawa-research](https://github.com/natsuki-ishikawa-research)** | 個人研究用。化学・生化学・数学などの再現可能な研究成果を、研究ごとのリポジトリとして公開するための名前空間。 |
 
 ---
 
