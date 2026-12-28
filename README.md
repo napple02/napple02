@@ -1,10 +1,11 @@
 ## ISHIKAWA Natsuki
 
-教育書出版社の編集者です。編集実務と、ライフセービング活動の現場で「あったらいいな」と思ったものを、生成AIの力を借りながら小さなWebツールにしています。
+教育書の編集者で、ライフセーバーです。教材づくりや出版実務、海辺の安全に役立つ小さなWebツールを、生成AIを活用しながら開発しています。
 
-- 📘 興味：海・科学（化学／生物）・教育・出版
+- 📘 関心分野は海・科学（化学／生物）・算数数学・教育・出版
 - 🌊 ライフセーバー（サーフ90茅ヶ崎ライフセービングクラブ）
-- 🤖 Learning to code with GenAI
+
+Education book editor and lifesaver. I build browser tools for teaching, publishing, and coastal safety.
 
 ---
 
@@ -27,6 +28,8 @@
 - [表記統一さん](https://edi-tool.github.io/hyoki-checker/) — 表記ゆれの検出と、統一済み `.docx` の書き出し
 - [黒板補正さん](https://edi-tool.github.io/kokuban-adjust/) — 斜めから撮った黒板写真を正面から見た形に補正
 - [ページ調整さん](https://edi-tool.github.io/page-count/) — 台割りに合うページ数の提案と背幅の概算
+- [立体書影さん](https://edi-tool.github.io/book_mockup/) — 展開カバーPDFから、判型と背幅に合わせた立体書影を作成
+- [文字数集計さん](https://edi-tool.github.io/moji-counter/) — 原稿の文字数や字数上限までの残りを確認
 
 **海・ライフセービング（surf90）**
 
@@ -57,6 +60,6 @@
 ### ⚠️ 注記
 
 - `surf90` の各ツールは、サーフ90茅ヶ崎ライフセービングクラブの公式なものではありません。個人が開発・管理しています。
-- 公開しているツールは、特に記載がないかぎり MIT License です。
+- ソースコードや文書のライセンスは、各リポジトリの記載をご確認ください。edi-tool の共通方針は [ライセンス運用方針](https://github.com/edi-tool/.github/blob/main/LICENSING.md) にまとめています。
 
 <sub>📍 Tokyo, Japan</sub>
