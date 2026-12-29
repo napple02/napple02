@@ -3,7 +3,7 @@
 教育書の編集者で、ライフセーバーです。教材づくりや出版実務、海辺の安全に役立つ小さなWebツールを、生成AIを活用しながら開発しています。
 
 - 📘 関心分野は海・科学（化学／生物）・算数数学・教育・出版
-- 🌊 ライフセーバー（サーフ90茅ヶ崎ライフセービングクラブ）
+- 🌊 ライフセーバー（[サーフ90茅ヶ崎ライフセービングクラブ](https://surf90.jp/)）
 
 Education book editor and lifesaver. I build browser tools for teaching, publishing, and coastal safety.
 
