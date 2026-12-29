@@ -1,8 +1,8 @@
 ## ISHIKAWA Natsuki
 
-教育書の編集者で、ライフセーバーです。教材づくりや出版実務、海辺の安全に役立つ小さなWebツールを、生成AIを活用しながら開発しています。
+教育系の編集者で、ライフセーバーです。教材づくりや出版実務、海辺の安全に役立つ小さなWebツールを、生成AIを活用しながら開発しています。
 
-- 📘 関心分野は海・科学（化学／生物）・算数数学・教育・出版
+- 📘 関心分野は、海・科学（化学／生物）・算数数学・教育・出版
 - 🌊 ライフセーバー（[サーフ90茅ヶ崎ライフセービングクラブ](https://surf90.jp/)）
 
 Education book editor and lifesaver. I build browser tools for teaching, publishing, and coastal safety.
@@ -30,6 +30,7 @@ Education book editor and lifesaver. I build browser tools for teaching, publish
 - [ページ調整さん](https://edi-tool.github.io/page-count/) — 台割りに合うページ数の提案と背幅の概算
 - [立体書影さん](https://edi-tool.github.io/book_mockup/) — 展開カバーPDFから、判型と背幅に合わせた立体書影を作成
 - [文字数集計さん](https://edi-tool.github.io/moji-counter/) — 原稿の文字数や字数上限までの残りを確認
+- [学習指導要領アーカイブ](https://edi-tool.github.io/curriculum-archive/) — 原稿の文字数や字数上限までの残りを確認
 
 **海・ライフセービング（surf90）**
 
